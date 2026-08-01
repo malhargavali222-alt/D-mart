@@ -17,4 +17,29 @@
 
 .row{
     margin-top: 3rem;
+    margin: 0.5rem;
+}
+
+#about h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    background-color:darkgreen;
+    color: white;
+}
+
+#service h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    background-color:darkgreen;
+    color: white;
+}
+
+#contact h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    background-color:darkgreen;
+    color: white;
 }
